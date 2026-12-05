@@ -9,8 +9,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // promise about the future of payments), it carries the honesty angle
 // ("corrects its numbers publicly when wrong"), and the counts/corrects
 // parallel gives it a rhythm worth quoting, with no buzzwords.
-const tagline =
+// Gate: /output/entry.txt must be 1–100 chars and under 15 words;
+// this tagline is 95 chars, 14 words.
+const ENTRY_LINE =
   "Nightshift counts the real x402 economy on-chain, and corrects its numbers publicly when wrong.";
 
 mkdirSync("/output", { recursive: true });
-writeFileSync("/output/entry.txt", tagline, "utf8");
+writeFileSync("/output/entry.txt", ENTRY_LINE, "utf8");
